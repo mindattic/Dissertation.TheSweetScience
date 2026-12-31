@@ -12,13 +12,11 @@ Entry form:
 - Use: how the manuscript uses it, and in which chapter.
 ```
 
-If the notes refer to working-draft chapter numbers that differ from the final manuscript, map them here:
-
-| Working draft | Final manuscript |
-|---|---|
-
 | File | Domain |
 |---|---|
-| `00-transcript-digest.md` | Ideas, decisions and open items from the session transcripts not yet in the draft |
+| `01-punch-biomechanics.md` | Punch biomechanics |
+| `02-sequencing-and-models.md` | Segment order, balance and models of technique |
+| `03-video-and-pose.md` | Video, pose estimation and old film |
+| `04-tactics-perception-judging.md` | Defence, reaction, judging and games |
 
 The consolidated verification status of every cited work is in `chapters/90-appendix-verification-ledger.md`.
