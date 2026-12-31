@@ -55,3 +55,16 @@ Written 31 December 2026, after the projection test and still before any film wa
 2. Order fails the gate at every frame rate tried once joint errors are included. It isn't scored.
 3. A person the source doesn't identify ("van Klaveren or opponent", "or partner") is described but never ranked.
 4. The first Dempsey-Tunney fight (1926) and the Dempsey-Carpentier film (1921) are excluded because the boxers can't be told apart by what the source states.
+
+### Gate decision after the rendered-figure test
+
+Written 31 December 2026, 00:40. State of knowledge at this moment: the medians of Hamadouche's training film and of the unnamed van Klaveren groups had been printed. Nothing had been measured in the Tunney-Dempsey fight, in Tunney's training or in Kokkonen's film, so no comparison between ranked boxers had been seen.
+
+5. The two tests disagree in places. An indicator is scored only if it passes in both tests and at both camera angles tried within 45 degrees of the side. That is the strictest reading of the gate.
+   - Cover passes everywhere (0.80 to 0.97). Scored.
+   - Readiness passes (six views of three recordings, small bias), on thin evidence. Scored.
+   - Recovery fails from the side on the rendered figure (0.29), though it passes at 45 degrees (0.81) and in the projection (0.59, 0.63). Not scored.
+   - Balance fails in the projection at 30 degrees (0.37), though it passes on the rendered figure (0.93, 0.98). Not scored.
+   - Order fails. Not scored.
+6. The ranking will also be reported with recovery added, and with recovery and balance added, to show what this decision changes.
+7. The bootstrap uses 2,000 resamples per boxer, combined at random into the 10,000 draws.
