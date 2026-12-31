@@ -46,3 +46,12 @@ correct only if they rank first in at least 95% of the draws. Otherwise the answ
 
 For each boxer with at least 5 counted punches in each setting: the difference of medians for every indicator, with a 95% interval from the same
 resampling. The setting is confounded with camera, opponent and target; the paper must say so.
+
+## Departures and clarifications
+
+Written 31 December 2026, after the projection test and still before any film was measured.
+
+1. Balance passes the gate only for a camera square to the boxer's line. At 30 degrees off it fails (correlation 0.37). The angle of the film cameras can't be controlled or measured well, so balance is left out of the composite. It is reported, not scored.
+2. Order fails the gate at every frame rate tried once joint errors are included. It isn't scored.
+3. A person the source doesn't identify ("van Klaveren or opponent", "or partner") is described but never ranked.
+4. The first Dempsey-Tunney fight (1926) and the Dempsey-Carpentier film (1921) are excluded because the boxers can't be told apart by what the source states.

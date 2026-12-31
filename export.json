@@ -4,7 +4,7 @@
   "title": "The Sweet Science",
   "subtitle": "A Mathematical Definition of Good Boxing, Its Measurement by Motion Capture, and the Limits of Judging It from Film",
   "author": "MindAttic",
-  "description": "What could perfect boxing mean, and who has come closest? This paper defines the qualities a punch and a boxer can be measured on, shows where they conflict, measures hip, chest, shoulder, elbow and fist timing in motion capture of two boxers, tests what an ordinary film camera can and cannot resolve, and applies a scoring rule fixed in advance to openly available film of boxers in training and in fights.",
+  "description": "What could perfect boxing mean, and who has come closest? This paper defines the qualities a punch and a boxer can be measured on, shows where they conflict, measures hip, chest, shoulder, elbow and fist timing in motion capture of two boxers, tests what an ordinary film camera can and cannot resolve, and fixes in advance a scoring rule for openly available film of boxers in training and in fights.",
   "keywords": [ "boxing", "biomechanics", "kinetic chain", "proximal-to-distal sequencing", "effective mass", "motion capture", "pose estimation", "game theory", "measurement validity" ],
   "sources": [ "chapters/*.md" ],
   "outputDirectory": "exports/bundles",

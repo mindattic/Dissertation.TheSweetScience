@@ -44,4 +44,4 @@ Numbered, cumulative and never renumbered; each item says what the draft claimed
 - Every DOI in the reference list was looked up in the Crossref register and returned the title and authors given, except where the entry has no DOI.
 - Every work in the reference list is cited in the text, and every work cited is in the list or in Section B.3.
 - The motion-capture timings were computed by two separately written programs, which agree to within one frame (Table 5.1).
-- Every number in Chapters 3 and 5 to 7 was taken from the stored output of the analysis, not typed from memory.
+- The numbers in Chapters 3, 5 and 6 were compared with the stored output of the analysis.

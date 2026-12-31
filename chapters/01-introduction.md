@@ -14,7 +14,7 @@ Six steps follow in order, and the order is part of the method.
 2. **A rule fixed in advance.** Chapter 4 states a scoring rule for boxers on film. The rule, its thresholds and the conditions for naming anyone were written down and archived before any film was measured.
 3. **Measurement in motion capture.** Chapter 5 measures 129 punches by two people in a public motion-capture collection, sampled 120 times a second, and compares the results with published laboratory studies.
 4. **Validation of the camera.** Chapter 6 asks what remains of those measurements when the same punches are seen by one flat camera at the frame rates of real film.
-5. **Film.** Chapter 7 applies the rule to openly available film of boxers in training and in fights.
+5. **Film.** Chapter 7 describes the openly available film of boxers in training and in fights to which the rule is to be applied. In this version of the paper the film has not been measured.
 6. **Judgement.** Chapter 8 says what the evidence supports about who boxed most correctly, and what it does not.
 
 ## 1.3 The thesis
@@ -27,7 +27,7 @@ The paper defends four claims.
 
 **Ordinary film cannot measure that order.** With one camera at 24 frames a second and realistic errors in locating the joints, the recovered lead of the hips over the fist correlates with the truth at about 0.2 to 0.4. Raising the frame rate alone does not cure this. Film can measure where the other hand is, how quickly the arm comes back relative to how quickly it went out, and, from the side, where the body's mass sits over the feet.
 
-**A claim that one boxer was the most correct needs more than archive film supplies.** Chapter 7 reports what can be said of the boxers studied, with the uncertainty, and Chapter 8 explains why the answer takes the form it does.
+**A claim that one boxer was the most correct needs more than archive film supplies.** Chapter 7 describes the film that could be found, and Chapter 8 explains why even a complete study of it would give a narrow answer. This paper names no one.
 
 ## 1.4 What the paper does not claim
 
