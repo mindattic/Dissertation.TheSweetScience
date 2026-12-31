@@ -1,26 +1,11 @@
 # Appendix A: Data and Code Availability
 
-The analysis code, the measurements and the scoring rule are kept with the manuscript, in the folders `analysis` and `data`. Neither the films nor the motion-capture recordings are redistributed; Table A.1 says where they are held.
+The analysis code and the measurements are kept with the manuscript, in the folders `analysis` and `data`. The motion-capture recordings are not redistributed.
 
 **Motion capture.** Carnegie Mellon University Graphics Lab motion capture database, subject 13, recordings 17 and 18, and subject 14, recordings 1, 2 and 3, in a public conversion to the BVH format whose notes state no restriction on use.
 
-**Table A.1.** Films found and catalogued. None has been measured in this version.
+**Files.** `data/mocap_punches.csv` has one row for each captured punch, `data/mocap_summary.json` the medians and intervals of Chapter 4, `data/mocap_turns.json` the turns of trunk and feet, and `data/mocap_hooks.csv` the hook. `data/models.json` holds the output of the models of Chapter 3, with every parameter in `analysis/models.py`.
 
-| Film | Date | Held by | Rights | Use |
-|---|---|---|---|---|
-| Gene Tunney newsreel, Pathé News | 1926 | Internet Archive, item GeneTunneyNewsreel | Published in the United States before 1931 | To be measured: training, Tunney and Dempsey |
-| Gene Tunney vs Jack Dempsey | 22 September 1927 | Internet Archive, item GeneTunneyVsJackDempsey | As above | To be measured: fight, both |
-| Jack Dempsey vs Gene Tunney | 23 September 1926 | Internet Archive, item JackDempseyVsGeneTunney | As above | Excluded: the boxers cannot be told apart by the stated clothing |
-| Jack Dempsey versus Georges Carpentier | 2 July 1921 | Internet Archive, item JackDempseyVersusGeorgesCarpentier | As above | Excluded: both in white, and the copy is too small |
-| Jack Dempsey vs Tommy Gibbons | 4 July 1923 | Internet Archive, item JackDempseyVersusTommyGibbons | As above | Not used |
-| Bep van Klaveren in training, Polygoon newsreel | 20 June 1938 | Wikimedia Commons | Public domain | Training |
-| Bep van Klaveren and François Sybille, Polygoon newsreel | 18 May 1931 | Wikimedia Commons | Public domain | Fight, boxers not named individually |
-| Bep van Klaveren and Christoforides, Polygoon newsreel | 7 November 1938 | Wikimedia Commons | Public domain | As above |
-| Bep van Klaveren and Assane Diouf, Polygoon newsreel | 19 June 1939 | Wikimedia Commons | Public domain | As above |
-| Luc van Dam and Bep van Klaveren, Polygoon newsreel | 11 August 1947 | Wikimedia Commons | Public domain | As above |
-| Portrait of Maïva Hamadouche (Objectif Tokyo 2020) | 2021 | Wikimedia Commons | CC BY 3.0 | Training |
-| Pekka Kokkonen in training, Filmisepon katsaus 198 | 1961 | Wikimedia Commons | CC BY 3.0 | Training |
+**Programs.** `analysis/mocap_study.py` is the second analysis of Section 4.2 and `analysis/original_mocap.py` the first; `analysis/audit_timing.py` is the audit. `analysis/figures.py` draws the figures.
 
-**Files.** `data/mocap_punches.csv` has one row for each captured punch. `data/models.json` holds the output of the models of Chapter 3, with every parameter in `analysis/models.py`. `data/validation_projection.json` holds the first validation of Chapter 6. There are no film measurements yet. `analysis/SCORING_RULE.md` is the rule of Chapter 4 as first written, followed by the list of departures.
-
-**Reproduction.** The films and recordings must be fetched from their holders. All random draws use fixed seeds.
+**Reproduction.** The recordings must be fetched from their holder. All random draws use fixed seeds.

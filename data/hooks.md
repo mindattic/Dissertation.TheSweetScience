@@ -1,10 +1,9 @@
 # Hooks: angles, turns, feet and order
 
-First version, 30 December 2026. Every number carries one of four marks:
+First version, 30 December 2026. Every number carries one of three marks:
 
 - **[M]** measured by someone in a laboratory and published; source below, full text read.
 - **[C]** measured here from motion capture. One lead hook only; no rear hook passed the test for one.
-- **[F]** read here by hand from still frames of film. One flat camera, so allow about 15 degrees and 5 cm.
 - **[E]** estimate, or what a coach teaches. No measurement was found.
 
 Elbow angle is the inside angle: 180 is a straight arm. Heights are given with the boxer upright.
@@ -14,11 +13,11 @@ Elbow angle is the inside angle: 180 is a straight arm. Heights are given with t
 | | Lead hook | Rear hook |
 |---|---|---|
 | Elbow at load | 55 [C, one punch]; use 60-80 [E] | use 60-85 [E] |
-| Elbow at impact | 98 ± 8 to 101 ± 6 [M1, hook in general]; use 90-110 | 117 ± 23 elite, 113 ± 18 junior [M2]; 106-120 on a short body hook [F2]; use 95-120 |
-| Elbow against shoulder at impact | level: 3 cm below [C, one punch]; level in both head hooks on film [F1] | about 15 cm below for a chin-height hook into a bag [F1]; 17-20 cm below for a body hook [F2] |
-| Elbow against fist at impact | 12 cm below the fist [C, one punch] | below the fist at chin height [F1]; level with it on a body hook [F2] |
-| Forearm slope, elbow to fist | up 35 [C, one punch, a high one]; level to up 20 for a chin-height target [E] | up about 20 at load and at contact, chin height [F1]; level, +5 to -5, on a body hook [F2] |
-| Chest turn, load to impact | 88-94 [C, one punch]; use 70-90 | no measured rear hook. Rear straight: 67, middle half 53-77 [C, 59 punches], and 73 trunk range in elite boxers [M3]. Dempsey's body hook is at least 90 [F2]. Use 75-95 [E] |
+| Elbow at impact | 98 ± 8 to 101 ± 6 [M1, hook in general]; use 90-110 | 117 ± 23 elite, 113 ± 18 junior [M2]; use 95-120 |
+| Elbow against shoulder at impact | level: 3 cm below [C, one punch] | not measured |
+| Elbow against fist at impact | 12 cm below the fist [C, one punch] | not measured |
+| Forearm slope, elbow to fist | up 35 [C, one punch, a high one]; level to up 20 for a chin-height target [E] | not measured |
+| Chest turn, load to impact | 88-94 [C, one punch]; use 70-90 | no measured rear hook. Rear straight: 67, middle half 53-77 [C, 59 punches], and 73 trunk range in elite boxers [M3]. Use 75-95 [E] |
 | Hip turn, load to impact | 62-65 [C, one punch]; use 45-65 | rear straight 48, middle half 32-59 [C]; use 50-70 [E] |
 | Lead foot turn on its ball | 1 [C, one punch: that boxer did not pivot]; coaches ask for a pivot, commonly drawn at 45-90. Use 45 [E] | 5-15 [E]; 11 in the rear straight [C] |
 | Rear foot turn on its ball | 9 [C, one punch]. Haislet ends with the right toe pointing straight to the side [E1] | 30-50, heel up [E]; 19 in the rear straight and 42 in four rear uppercuts [C] |
@@ -44,8 +43,6 @@ These are ways in which a hook can depart from the evidence above. How often box
 2. Hips and chest turn together. The chest should trail the hips by about 25-50 ms, so for a moment the waist is wound.
 3. The feet stay planted. At least the foot on the punching side turns, heel up.
 4. The elbow angle opens during the swing. It should stay near 90-120 once the arm is moving; a hook that goes past about 140 is a swing.
-5. The elbow is forced level with the fist every time. In film of a professional champion hitting a bag at chin height the elbow sits about 15 cm below the
-   shoulder and the forearm rises about 20 degrees. A level forearm belongs to a level target: elbow height should follow target height.
 
 ## Where sources disagree
 
@@ -56,9 +53,8 @@ These are ways in which a hook can depart from the evidence above. How often box
 
 ## Not known
 
-- No study was found that measured how far either foot pivots in a hook, or chest and hip turn in degrees for a hook. Those rows lean on one captured punch, on straights, on film and on coaching.
+- No study was found that measured how far either foot pivots in a hook, or chest and hip turn in degrees for a hook. Those rows lean on one captured punch, on straights and on coaching.
 - Stanley and colleagues (2018) measured hooks in three dimensions and may have some of this. The full text could not be opened, so nothing here comes from it.
-- The film clips can't give times: one is silent film of unknown speed and the other looks slowed down.
 
 ## Sources
 
@@ -69,5 +65,3 @@ These are ways in which a hook can depart from the evidence above. How often box
 - [M4] Stewart et al. (2025), *Bioengineering* 12(12), 1355, doi 10.3390/bioengineering12121355.
 - [E1] Haislet (1940), *Boxing*, The Ronald Press, pp. 41-46 (read in a transcription).
 - [C] `analysis/hooks_mocap.py`, `analysis/turns_mocap.py`; `data/mocap_hooks.csv`, `data/mocap_turns.json`. Two people of unknown skill, shadow-boxing, no target.
-- [F1] Maïva Hamadouche, training film, 2021 (Wikimedia Commons, CC BY 3.0): rear hooks into a bag at 2:16.1, 2:17.2 and 2:21.4; lead hooks in the air at 1:02.5 and 1:03.2, seen from below, which exaggerates the fist's height.
-- [F2] Jack Dempsey, short right-hand body hooks aimed at a held ball, Pathé News, 1926, 1:34-1:41.

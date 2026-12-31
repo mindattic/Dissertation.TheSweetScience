@@ -30,8 +30,6 @@ Herring, R. M., & Chapman, A. E. (1992). Effects of changes in segmental values 
 
 Hof, A. L., Gazendam, M. G. J., & Sinke, W. E. (2005). The condition for dynamic stability. *Journal of Biomechanics, 38*(1), 1–8. https://doi.org/10.1016/j.jbiomech.2004.03.025
 
-Jiang, T., Lu, P., Zhang, L., Ma, N., Han, R., Lyu, C., Li, Y., & Chen, K. (2023). *RTMPose: Real-time multi-person pose estimation based on MMPose* (arXiv:2303.07399). arXiv. https://arxiv.org/abs/2303.07399
-
 Khan, N., Wang, H. D., Bullard, E. F., Ghosh, R., Haan, R., Agrawal, A., Ma, M., & Sarkar, N. (2026). Skill Profiling with Attributable Reasoning (SPAR): A wearable analysis system for boxing. *Sensors, 26*(23), Article 7742. https://doi.org/10.3390/s26237742
 
 Khasanshin, I., & Osipov, A. (2021). Using an artificial neural network to develop an optimal model of straight punch in boxing and training in punch techniques based on this model and real-time feedback. *PLOS ONE, 16*(11), Article e0259457. https://doi.org/10.1371/journal.pone.0259457
@@ -45,8 +43,6 @@ Liu, Y., Zhu, Z., Chen, X., Deng, C., Ma, X., & Zhao, B. (2022). Biomechanics of
 Marshall, R. N., & Elliott, B. C. (2000). Long-axis rotation: The missing link in proximal-to-distal segmental sequencing. *Journal of Sports Sciences, 18*(4), 247–254. https://doi.org/10.1080/026404100364983
 
 Martusciello, F., Perazzetti, A., Kaçurri, A., Consolati, M., & Tessitore, A. (2025). Notational analysis of the final matches of the 2023 IBA Women’s World Boxing Championships. *Journal of Functional Morphology and Kinesiology, 10*(3), Article 350. https://doi.org/10.3390/jfmk10030350
-
-Mazzanti, N. (2015, October 23). *Silent frame rates and DCP: A guest essay by Nicola Mazzanti*. Observations on Film Art. https://www.davidbordwell.net/blog/2015/10/23/silent-frame-rates-and-dcp-a-guest-essay-by-nicola-mazzanti/
 
 Munda, G., Kuvačić, G., Besal, S., Karpljuk, D., Batista, M., Rydzik, Ł., & Šimenko, J. (2026). Consistency of judging under the World Boxing 10-Point Must Scoring System: Single-judge and five-judge aggregate reliability across the 60 kg, 75 kg, and 90+ kg categories at the 2025 World Boxing Championships. *Sports, 14*(9), Article 403. https://doi.org/10.3390/sports14090403
 

@@ -10,21 +10,17 @@ This manuscript follows a strict rule: no source is cited as if it had been chec
 
 ## B.1 Full text read (in whole or in the relevant parts)
 
-Adamec et al. (2021); Akin et al. (2021) [abstract and introduction]; Bingül et al. (2018); Chen et al. (2026); Dinu & Louis (2020); Dunn et al. (2017); Duvelek et al. (2026); Finlay et al. (2023); Haislet (1940) [pp. 2–46, in a transcription]; Khan et al. (2026) [abstract, introduction and methods]; Khasanshin & Osipov (2021) [introduction, results and conclusion]; Lahkar et al. (2022); Liu et al. (2022); Martusciello et al. (2025); Mazzanti (2015); Munda et al. (2026); Palacios-Huerta (2003); Roberts et al. (2013); Serrien & Baeyens (2018); Skalski et al. (2025); Stewart et al. (2025); Tan et al. (2026); Walker & Wooders (2001); Wan & Liu (2026); Wang & Korobeynikov (2026); Wang et al. (2026) [abstract and introduction]; Wu et al. (2025) [abstract and results].
+Adamec et al. (2021); Akin et al. (2021) [abstract and introduction]; Bingül et al. (2018); Chen et al. (2026); Dinu & Louis (2020); Dunn et al. (2017); Duvelek et al. (2026); Finlay et al. (2023); Haislet (1940) [pp. 2–46, in a transcription]; Khan et al. (2026) [abstract, introduction and methods]; Khasanshin & Osipov (2021) [introduction, results and conclusion]; Lahkar et al. (2022); Liu et al. (2022); Martusciello et al. (2025); Munda et al. (2026); Palacios-Huerta (2003); Roberts et al. (2013); Serrien & Baeyens (2018); Skalski et al. (2025); Stewart et al. (2025); Tan et al. (2026); Walker & Wooders (2001); Wan & Liu (2026); Wang & Korobeynikov (2026); Wang et al. (2026) [abstract and introduction]; Wu et al. (2025) [abstract and results].
 
 ## B.2 Abstract or publisher page read
 
-Alexander (1991); Atha et al. (1985); Dunn et al. (2022); Herring & Chapman (1992); Hof et al. (2005); Jiang et al. (2023); Lenetsky et al. (2015); Marshall & Elliott (2000); Pfister et al. (2023); Piorkowski et al. (2011); Putnam (1993); Sha & Chiu (2026); Smith et al. (2000); Stanley et al. (2018); Walilko et al. (2005); Woods et al. (2015); Zheng et al. (2025).
+Alexander (1991); Atha et al. (1985); Dunn et al. (2022); Herring & Chapman (1992); Hof et al. (2005); Lenetsky et al. (2015); Marshall & Elliott (2000); Pfister et al. (2023); Piorkowski et al. (2011); Putnam (1993); Sha & Chiu (2026); Smith et al. (2000); Stanley et al. (2018); Walilko et al. (2005); Woods et al. (2015); Zheng et al. (2025).
 
 The claims attributed to these works are confined to their abstracts. Stanley et al. (2018) bears most directly on this paper and should be the first to be read in full.
 
 ## B.3 Record located
 
 **Cited directly at this level.** Carnegie Mellon University (n.d.) [the site did not respond; the data were used in a public conversion with its accompanying notes]; Winter (2009). Winter is cited only for the standard table of segment masses. The Carnegie Mellon site did not answer when tried; the recordings were used in a public conversion.
-
-**Named in the text only through a secondary source that was read.** This work is not in the reference list:
-
-- Brownlow, K. (1980). Silent films: What was the right speed? *Sight and Sound, 49*(3), 164–167. As cited in Mazzanti (2015).
 
 ## B.4 Corrections made to the working draft
 
@@ -43,5 +39,5 @@ Numbered, cumulative and never renumbered; each item says what the draft claimed
 
 - Every DOI in the reference list was looked up in the Crossref register and returned the title and authors given, except where the entry has no DOI.
 - Every work in the reference list is cited in the text, and every work cited is in the list or in Section B.3.
-- The motion-capture timings were computed by two separately written programs, which agree to within one frame (Table 5.1).
-- The numbers in Chapters 3, 5 and 6 were compared with the stored output of the analysis.
+- The motion-capture timings were computed by two separately written programs, which agree to within one frame (Table 4.1).
+- The numbers in Chapters 3 and 4 were compared with the stored output of the analysis.

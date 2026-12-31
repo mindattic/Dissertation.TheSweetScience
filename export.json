@@ -2,10 +2,10 @@
   // MindAttic.Export bundle definition for the manuscript.
   // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
   "title": "The Sweet Science",
-  "subtitle": "A Mathematical Definition of Good Boxing, Its Measurement by Motion Capture, and the Limits of Judging It from Film",
+  "subtitle": "A Mathematical Definition of Good Boxing and Its Measurement by Motion Capture",
   "author": "MindAttic",
-  "description": "What could perfect boxing mean, and who has come closest? This paper defines the qualities a punch and a boxer can be measured on, shows where they conflict, measures hip, chest, shoulder, elbow and fist timing in motion capture of two boxers, tests what an ordinary film camera can and cannot resolve, and fixes in advance a scoring rule for openly available film of boxers in training and in fights.",
-  "keywords": [ "boxing", "biomechanics", "kinetic chain", "proximal-to-distal sequencing", "effective mass", "motion capture", "pose estimation", "game theory", "measurement validity" ],
+  "description": "What could perfect boxing mean? This paper defines nine qualities a punch and a boxer can be measured on, shows with small models where they conflict, and measures the timing of hips, chest, shoulder, elbow and fist in motion capture of 129 punches. The speed of the trunk's turn goes with the speed of the fist; its timing does not.",
+  "keywords": [ "boxing", "biomechanics", "punching", "kinetic chain", "proximal-to-distal sequencing", "effective mass", "motion capture", "game theory", "Pareto efficiency" ],
   "sources": [ "chapters/*.md" ],
   "outputDirectory": "exports/bundles",
   "fileBaseName": "THE-SWEET-SCIENCE",

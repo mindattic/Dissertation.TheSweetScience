@@ -1,4 +1,4 @@
-"""The small models of the mathematics chapter. python models.py <data folder>. Every parameter is written here; none is fitted to film."""
+"""The small models of the mathematics chapter. python models.py <data folder>. Every parameter is written here; none is fitted to a boxer."""
 import sys,json,csv,numpy as np
 from scipy.optimize import linprog
 from scipy.stats import norm,rankdata

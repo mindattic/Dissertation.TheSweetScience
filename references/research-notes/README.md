@@ -16,7 +16,7 @@ Entry form:
 |---|---|
 | `01-punch-biomechanics.md` | Punch biomechanics |
 | `02-sequencing-and-models.md` | Segment order, balance and models of technique |
-| `03-video-and-pose.md` | Video, pose estimation and old film |
+| `03-measurement-without-markers.md` | Measuring movement without markers |
 | `04-tactics-perception-judging.md` | Defence, reaction, judging and games |
 
 The consolidated verification status of every cited work is in `chapters/90-appendix-verification-ledger.md`.

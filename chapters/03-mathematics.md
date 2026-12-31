@@ -35,7 +35,7 @@ Speed and mass are not interchangeable. The head's change of speed is proportion
 
 **What it costs.** Speed needs distance in which to accelerate, and distance needs time. Effective mass needs the arm and trunk braced behind the fist at contact, which commits them.
 
-The section describes the mechanics of a contact and has an uncomfortable reading: the change of head velocity is also the mechanism of brain injury. Nothing in this paper treats harm as a good. Under amateur scoring a clean punch counts whether or not it hurts, and none of the qualities scored in Chapter 4 is a measure of force.
+The section describes the mechanics of a contact and has an uncomfortable reading: the change of head velocity is also the mechanism of brain injury. Nothing in this paper treats harm as a good. Under amateur scoring a clean punch counts whether or not it hurts, and the argument of this paper does not depend on harm.
 
 ## 3.3 Order and timing: why the hips go first
 
@@ -53,7 +53,7 @@ If the contributions are independent, the sum is largest when all the peaks coin
 
 *Figure 3.1.* A two-stage model of a straight punch. $M$ = 45 kg, $m$ = 3.5 kg, $F_L$ = 900 N, $F_A$ = 350 N, $V_L$ = 2.2 m/s, $V_A$ = 9 m/s, $s$ = 0.5 m.
 
-Now a delay helps. With 10 cm of leg drive the best delay is 70 ms; with 5 cm it is 20 ms and with 20 cm it is 120 ms (Figure 3.1). When the forces of legs and arm are each varied by 30% either way, the best delay for 10 cm stays between 50 and 80 ms. The measured medians of Chapter 5, 50 ms for the chest and 88 to 100 ms for the hips, fall in this range.
+Now a delay helps. With 10 cm of leg drive the best delay is 70 ms; with 5 cm it is 20 ms and with 20 cm it is 120 ms (Figure 3.1). When the forces of legs and arm are each varied by 30% either way, the best delay for 10 cm stays between 50 and 80 ms. The measured medians of Chapter 4, 50 ms for the chest and 88 to 100 ms for the hips, fall in this range.
 
 Three features of the result matter more than the agreement.
 
@@ -87,11 +87,11 @@ $$X_e = \frac{\int_0^T \mu(\Omega \setminus B(t))\,dt}{T} ,$$
 
 with $\mu$ weighting directions by how likely they are to be used. Two boxers with the same $C$ can have different $X_e$: one with a hand by the cheek, one with the chin behind a raised lead shoulder.
 
-$C$ can be measured on film; $X_e$ in general cannot, because $\mu$ belongs to the opponent. This is the first case in which the quality of interest and the measurable quantity are different things. The evidence of Section 2.5, that winners kept a lower guard for longer, is a reminder that they are.
+$C$ can be measured from one body; $X_e$ in general cannot, because $\mu$ belongs to the opponent. This is the first case in which the quality of interest and the measurable quantity are different things. The evidence of Section 2.5, that winners kept a lower guard for longer, is a reminder that they are.
 
 ## 3.6 Recovery
 
-After full extension the arm must return before it can guard or strike. If the punch goes out in $T_o$ and comes back in $T_r$, then the arm is away for $T_o + T_r$, and the ratio $\rho = T_r / T_o$ says how the boxer spends that time. The ratio needs no clock, only a constant frame rate within the shot, which makes it the one timing measure that survives silent film (Section 2.10).
+After full extension the arm must return before it can guard or strike. If the punch goes out in $T_o$ and comes back in $T_r$, then the arm is away for $T_o + T_r$, and the ratio $\rho = T_r / T_o$ says how the boxer spends that time. Being a ratio, it allows short and long punches to be compared.
 
 A low $\rho$ is good for defence. It is not free. A hand pulled back early in the punch reduces the push behind the contact, and a combination may leave the first hand out as a measure, a screen or a frame. A boxer with a slow return is therefore not always careless.
 
@@ -118,7 +118,7 @@ The conclusion is conditional and is stated as one: *if* an opponent can read th
 
 At distance $D$, a punch of mean speed $\bar v$ arrives after $D/\bar v$. Moving 0.2 m farther away adds roughly 30 to 40 ms at 5 to 7 m/s, which by Table 3.2 can be worth 25 points of defensive success. Distance is the cheapest defence there is.
 
-It is symmetrical between equals: if I can reach you, you can reach me. Two things break the symmetry. Longer arms do so permanently. Angle does so briefly. If one boxer stands off the other's centre line by an angle $\theta$, the opponent's rear hand has to cross an extra distance of about $w \sin\theta$ for shoulders of width $w$, and the opponent's feet have to turn before the whole reach is available, while the first boxer's own line stays square. For $w$ = 0.4 m and $\theta$ = 30 degrees that is 0.2 m, again 30 to 40 ms. This is the arithmetic of footwork. It also explains why footwork is hard to score from film: the value of a step lies in the relation between two bodies and needs both, in three dimensions.
+It is symmetrical between equals: if I can reach you, you can reach me. Two things break the symmetry. Longer arms do so permanently. Angle does so briefly. If one boxer stands off the other's centre line by an angle $\theta$, the opponent's rear hand has to cross an extra distance of about $w \sin\theta$ for shoulders of width $w$, and the opponent's feet have to turn before the whole reach is available, while the first boxer's own line stays square. For $w$ = 0.4 m and $\theta$ = 30 degrees that is 0.2 m, again 30 to 40 ms. This is the arithmetic of footwork. It also explains why footwork is hard to measure: the value of a step lies in the relation between two bodies and needs both, in three dimensions.
 
 ## 3.9 The choice of punches as a game
 
@@ -141,13 +141,13 @@ The solution throws the rear straight 78% of the time and the lead hook 22%, wit
 
 Now improve one punch. Make every outcome of the rear straight 30% better. The value rises to 0.26, as it should. But the attacker's share of rear straights *falls*, from 78% to 74%, because the defender now guards against it more. A boxer with an excellent rear hand may be seen throwing it less often. Counting punches therefore does not reveal which is best, and "should have thrown the right more" is not a conclusion that the frequency of the right can support.
 
-Mixing is not an accident of the numbers chosen. When the entries were disturbed at random 4,000 times (standard deviation 0.15), the best strategy was a mixture in 95% of the games. In such games, what can be tested is not frequency but equality: a boxer who mixes optimally should gain about as much from each punch in the mixture, the test applied in tennis and football (Section 2.11).
+Mixing is not an accident of the numbers chosen. When the entries were disturbed at random 4,000 times (standard deviation 0.15), the best strategy was a mixture in 95% of the games. In such games, what can be tested is not frequency but equality: a boxer who mixes optimally should gain about as much from each punch in the mixture, the test applied in tennis and football (Section 2.10).
 
 The game also bears on the meaning of technique. A slightly less efficient jab that looks exactly like the start of three other punches can be worth more than a perfect jab that looks like nothing else. The value of a motion includes what it hides.
 
 ## 3.10 Energy
 
-If a punch needs $E$ joules at the body and muscle works at an efficiency $\eta$ of about a quarter, its metabolic cost is $E/\eta$. In Chapter 5 the kinetic energy of the whole body at the fist's peak speed is about 0.67 J per kilogram, or 50 J for 75 kg, so on the order of 200 J of fuel for each punch. Fifty such punches in a three-minute round cost 10 kJ, or 56 W averaged over the round, on top of the larger cost of moving and of holding the arms up. The figure is an order of magnitude and leaves out the work of stopping the arm and bringing it back.
+If a punch needs $E$ joules at the body and muscle works at an efficiency $\eta$ of about a quarter, its metabolic cost is $E/\eta$. In Chapter 4 the kinetic energy of the whole body at the fist's peak speed is about 0.67 J per kilogram, or 50 J for 75 kg, so on the order of 200 J of fuel for each punch. Fifty such punches in a three-minute round cost 10 kJ, or 56 W averaged over the round, on top of the larger cost of moving and of holding the arms up. The figure is an order of magnitude and leaves out the work of stopping the arm and bringing it back.
 
 The energy that reaches the target depends on effective mass and speed; the energy spent depends on everything that moved. An economical technique moves only what has to move. That pulls against Section 3.3, where moving the trunk is what makes the fist fast.
 
@@ -184,4 +184,4 @@ The lesson is not that boxers should not use their legs. It is that a composite 
 
 ## 3.12 Conclusions for measurement
 
-Mechanics predicts that good boxing will look like a set of compromises that change with distance, purpose and opponent. A dominant technique is not to be expected. A scoring rule should therefore (a) state its weights, (b) show what happens when they change, (c) prefer qualities whose meaning does not depend on intentions the camera cannot see, and (d) refuse to name a best boxer when the name depends on the weights. The next chapter does this.
+Mechanics predicts that good boxing will look like a set of compromises that change with distance, purpose and opponent. A dominant technique is not to be expected. A scoring rule should therefore (a) state its weights, (b) show what happens when they change, (c) prefer qualities whose meaning does not depend on intentions an observer cannot see, and (d) refuse to name a best technique when the name depends on the weights. The next chapter turns from what the models predict to what two people did.

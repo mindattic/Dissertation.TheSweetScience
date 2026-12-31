@@ -10,7 +10,7 @@
 - Carnegie Mellon University Graphics Lab. (n.d.). *CMU graphics lab motion capture database* [Data set]. http://mocap.cs.cmu.edu/
 - Verification: record located (the site did not respond; the data were used in a public conversion with its accompanying notes)
 - Content: Five boxing recordings, subjects 13 and 14.
-- Use: Chapter 5, Appendix A.
+- Use: Chapter 4, Appendix A.
 
 ### Herring1992
 - Herring, R. M., & Chapman, A. E. (1992). Effects of changes in segmental values and timing of both torque and torque reversal in simulated throws. *Journal of Biomechanics, 25*(10), 1173–1184. https://doi.org/10.1016/0021-9290(92)90073-A
@@ -58,13 +58,13 @@
 - Serrien, B., & Baeyens, J.-P. (2018). Systematic review and meta-analysis on proximal-to-distal sequencing in team handball: Prospects for talent detection? *Journal of Human Kinetics, 63*(1), 9–21. https://doi.org/10.2478/hukin-2018-0002
 - Verification: full text read
 - Content: Pooled peak times −118, −57, −34, −9, +6 ms; three research groups.
-- Use: Chapters 2.3, 5.5.
+- Use: Chapters 2.3, 4.5.
 
 ### Winter2009
 - Winter, D. A. (2009). *Biomechanics and motor control of human movement* (4th ed.). Wiley. https://doi.org/10.1002/9780470549148
 - Verification: record located
 - Content: Standard segment-mass table; values taken as commonly tabulated.
-- Use: Chapter 5.2.
+- Use: Chapter 4.2.
 
 ## Corrections to the draft
 

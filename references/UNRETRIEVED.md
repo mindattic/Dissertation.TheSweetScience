@@ -19,5 +19,4 @@ the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`)
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
-| Winter (2009) | Catalogue record | 5.2 | Segment-mass table |
-| Brownlow (1980), as cited in Mazzanti (2015) | Title, through the citing essay | 2.10 | *Sight and Sound, 49*(3) |
+| Winter (2009) | Catalogue record | 4.2 | Segment-mass table |

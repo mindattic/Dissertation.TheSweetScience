@@ -4,7 +4,7 @@
 - Adamec, J., Hofer, P., Pittner, S., Monticelli, F., Graw, M., & Schöpfer, J. (2021). Biomechanical assessment of various punching techniques. *International Journal of Legal Medicine, 135*(3), 853–859. https://doi.org/10.1007/s00414-020-02440-8
 - Verification: full text read
 - Content: 50 volunteers without fight training; fist 1,523 N, 7.7 m/s, effective mass 2.60 kg (dominant), 2.76 kg (other hand).
-- Use: Chapters 2, 5: effective mass.
+- Use: Chapters 2, 4: effective mass.
 
 ### Atha1985
 - Atha, J., Yeadon, M. R., Sandover, J., & Parsons, K. C. (1985). The damaging punch. *BMJ, 291*(6511), 1756–1757. https://doi.org/10.1136/bmj.291.6511.1756
@@ -16,13 +16,13 @@
 - Bingül, B. M., Bulgan, C., Tore, O., Bal, E., & Aydin, M. (2018). The effects of biomechanical factors to teach different hook punch techniques in boxing and education strategies. *Journal of Education and Training Studies, 6*(3a), 8–12. https://doi.org/10.11114/jets.v6i3a.3153
 - Verification: full text read
 - Content: Elbow angle at impact 98–103 degrees; hand speed 1.5–1.6 m/s, far below other studies.
-- Use: Chapters 2.4, 5.4.
+- Use: Chapters 2.4, 4.4.
 
 ### Dinu2020
 - Dinu, D., & Louis, J. (2020). Biomechanical analysis of the cross, hook, and uppercut in junior vs. elite boxers: Implications for training and talent identification. *Frontiers in Sports and Active Living, 2*, Article 598861. https://doi.org/10.3389/fspor.2020.598861
 - Verification: full text read
 - Content: Joint angles at impact, foot shares, segment contributions; 15 elite and 8 junior boxers.
-- Use: Chapters 2.4, 5.
+- Use: Chapters 2.4, 4.
 
 ### Dunn2022
 - Dunn, E. C., Humberstone, C. E., Franchini, E., Iredale, K. F., & Blazevich, A. J. (2022). Relationships between punch impact force and upper- and lower-body muscular strength and power in highly trained amateur boxers. *Journal of Strength and Conditioning Research, 36*(4), 1019–1025. https://doi.org/10.1519/JSC.0000000000003585
@@ -40,7 +40,7 @@
 - Haislet, E. L. (1940). *Boxing*. The Ronald Press.
 - Verification: full text read (pp. 2–46, in a transcription)
 - Content: Coaching manual; hook taught hip and shoulder first, weight back over the rear leg.
-- Use: Chapters 2.4, 5.4.
+- Use: Chapters 2.4, 4.4.
 
 ### Lenetsky2015
 - Lenetsky, S., Nates, R. J., Brughelli, M., & Harris, N. K. (2015). Is effective mass in combat sports punching above its weight? *Human Movement Science, 40*, 89–97. https://doi.org/10.1016/j.humov.2014.11.016
@@ -94,7 +94,7 @@
 - Wan, J., & Liu, Y. (2026). Kinematic and kinetic differences between lead and rear straight punches in elite boxers: Bilateral asymmetry and training implications. *BMC Sports Science, Medicine and Rehabilitation, 18*(1), Article 292. https://doi.org/10.1186/s13102-026-01738-1
 - Verification: full text read
 - Content: 17 elite boxers; trunk range and speed, fist speed, force, duration.
-- Use: Chapters 2.4, 5.5.
+- Use: Chapters 2.4, 4.5.
 
 ## Corrections to the draft
 

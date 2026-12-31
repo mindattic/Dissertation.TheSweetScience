@@ -1,6 +1,6 @@
 # Citation verification status
 
-**Last updated:** 2026-12-30.
+**Last updated:** 2026-12-31.
 
 Every work cited in the manuscript is located in a research pass, and its verification level is recorded in the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`):
 

@@ -1,6 +1,6 @@
 # Chapter 2: What Has Been Measured
 
-This chapter reviews what laboratories have measured about punching, what is known about the order of body segments in fast arm movements, how quickly people react, how contests are judged and won, and how well software recovers a body's position from video. The levels at which each source was read are in Appendix B.
+This chapter reviews what laboratories have measured about punching, what is known about the order of body segments in fast arm movements, how quickly people react, how contests are judged and won, and how well movement can be measured without markers. The levels at which each source was read are in Appendix B.
 
 ## 2.1 How hard and how fast
 
@@ -26,7 +26,7 @@ Peak force is a poor currency across laboratories. It depends on the stiffness o
 
 ## 2.2 Effective mass
 
-The force and speed of a punch are joined by its effective mass: the mass that, moving at the fist's speed, would deliver the same momentum. An average forearm and hand weigh about 2.2% of body mass and an average whole arm about 5% (as used in Section 5.2), so for a boxer of 75 kg the whole arm is 3.7 kg and moves at many speeds at once. Measured effective masses of 2.6 to 2.9 kg (Adamec et al., 2021, Results; Walilko et al., 2005, abstract) come from untrained volunteers and Olympic boxers alike. They say that a clean straight carries roughly the momentum of the arm alone. The popular idea that a good punch puts the whole body behind the fist is, taken literally, wrong by an order of magnitude; the body's part is to set the arm in motion and to keep the wrist, elbow and shoulder from giving way.
+The force and speed of a punch are joined by its effective mass: the mass that, moving at the fist's speed, would deliver the same momentum. An average forearm and hand weigh about 2.2% of body mass and an average whole arm about 5% (as used in Section 4.2), so for a boxer of 75 kg the whole arm is 3.7 kg and moves at many speeds at once. Measured effective masses of 2.6 to 2.9 kg (Adamec et al., 2021, Results; Walilko et al., 2005, abstract) come from untrained volunteers and Olympic boxers alike. They say that a clean straight carries roughly the momentum of the arm alone. The popular idea that a good punch puts the whole body behind the fist is, taken literally, wrong by an order of magnitude; the body's part is to set the arm in motion and to keep the wrist, elbow and shoulder from giving way.
 
 Lenetsky et al. (2015, abstract) argue that effective mass deserves study as a skill of its own, since it depends on how the body stiffens at impact. Dunn et al. (2022, abstract) related punch force in highly trained amateurs to strength and power of the legs as well as of the arms.
 
@@ -56,11 +56,11 @@ No study was found that reports, in degrees, how far either foot turns in a hook
 
 Punches have been measured far more often than defences. Wang and Korobeynikov (2026, abstract) recorded slips, ducks and sidesteps by 28 boxers. International boxers moved their centre of mass farther and faster than national ones (12.3% and 18.6%) and more repeatably. The combination is worth noting: the better group was both faster and more consistent, so consistency was not bought with caution.
 
-Dunn et al. (2017, Results) coded behaviour in elite amateur bouts and found that the winners' guard was down for longer than the losers' in every round (28.8 against 20.0 seconds in the first; Table 3). The authors conclude that dropped guards did not affect the result (abstract). Either reading counts against the use of a high guard as a plain measure of quality. A dropped guard may be a mistake, or a sign that a boxer controls the distance so well that a high guard is not needed. A camera sees the same picture.
+Dunn et al. (2017, Results) coded behaviour in elite amateur bouts and found that the winners' guard was down for longer than the losers' in every round (28.8 against 20.0 seconds in the first; Table 3). The authors conclude that dropped guards did not affect the result (abstract). Either reading counts against the use of a high guard as a plain measure of quality. A dropped guard may be a mistake, or a sign that a boxer controls the distance so well that a high guard is not needed. The two look the same from outside.
 
 ## 2.6 Reaction
 
-A simple reaction, pressing a key on seeing a flash, takes about 231 ms, or 213 ms after the delay of the equipment is removed, of which about 131 ms is the time to detect the signal (Woods et al., 2015, abstract). A boxer has to do more: tell one punch from another, choose an answer and move the head or a glove. Straights take about 170 to 190 ms from the start of the hand's movement to full extension (Section 5.3). A defence that begins with the punch is therefore usually late, and defence must rest on something earlier: distance, posture, and preparation that the opponent gives away. In film-occlusion tests boxers did better when shown more of the approach (Wu et al., 2025, Results). Feints exploit exactly this dependence (Pfister et al., 2023, abstract).
+A simple reaction, pressing a key on seeing a flash, takes about 231 ms, or 213 ms after the delay of the equipment is removed, of which about 131 ms is the time to detect the signal (Woods et al., 2015, abstract). A boxer has to do more: tell one punch from another, choose an answer and move the head or a glove. Straights take about 170 to 190 ms from the start of the hand's movement to full extension (Section 4.3). A defence that begins with the punch is therefore usually late, and defence must rest on something earlier: distance, posture, and preparation that the opponent gives away. In film-occlusion tests boxers did better when shown more of the approach (Wu et al., 2025, Results). Feints exploit exactly this dependence (Pfister et al., 2023, abstract).
 
 ## 2.7 Judging and winning
 
@@ -76,22 +76,18 @@ One study has built one. Khasanshin and Osipov (2021, Results and Conclusion) de
 
 The result shows that a model built for a stated purpose can be useful. It does not show that there is one ideal punch. The definition contains only force and speed, so the model is ideal for hitting hard and fast and is silent about being hit back. The data came from the fist and cannot say how the body produced the movement. And the correlation is partly built in, because the model was made from punches of the kind that score well.
 
-## 2.9 Seeing the body in video
+## 2.9 Measuring movement without markers
 
-Software now estimates joint positions in ordinary video. RTMPose (Jiang et al., 2023, abstract), used here, is among the faster and more accurate of the open estimators on public image collections. Those collections consist mostly of everyday scenes, so accuracy in sport has to be tested.
+The reference method for human movement is an optical system that follows markers on the skin. Software can now estimate joint positions from ordinary video, which would let boxers be measured where they train and compete. Its accuracy in sport has to be tested, and has been.
 
 With several synchronized cameras the results in boxing are good but not perfect. Lahkar et al. (2022, Results) compared a markerless system with skin markers in three elite boxers: shoulder and wrist centres agreed within 2.5 cm, elbows less well, and joint angles differed by 6 to 12 degrees at the shoulder and up to 23 degrees at the elbow. With a single camera the results are worse. Duvelek et al. (2026, Results) tested estimators on kickboxing techniques and found acceptable agreement in 3 of 17 characteristics for one RTMPose model; the best model's median error in the duration of a phase was 43 ms, about one frame of their video. Tan et al. (2026, title and abstract) reached a similar verdict for badminton, stated in their title: limited accuracy, but usable for detecting consistent patterns. Zheng et al. (2025, abstract) found an RTMPose system feasible for single-player basketball tasks. A more favourable result comes from punches by mixed martial arts fighters, where flat and three-dimensional analysis agreed well on joint angles (intraclass correlations of 0.81 to 0.99), better at the shoulder than at the elbow (Skalski et al., 2025, abstract).
 
-These studies measure errors in angle or position. Hardly any ask the question this paper needs answered: at a given frame rate and joint error, does the *time* at which a segment peaks survive? Chapter 6 takes it up.
+These studies mostly test angles, positions and the length of phases. They do not settle whether the *time* at which a segment turns fastest can be recovered without markers. The timings in this paper therefore come from marker-based motion capture.
 
-## 2.10 Old film
-
-Much of the film that is free to study is silent or early sound film. Silent film was not made at one speed. Cameras were cranked by hand or run at variable rates, and films were projected at rates from about 16 frames a second, sometimes lower, to 24, sometimes higher (Mazzanti, 2015). Brownlow (1980, as cited in Mazzanti, 2015) made the same point against the idea of a standard silent speed. A digital copy of a silent film may have been slowed, or had frames repeated, without a note. A time in seconds measured from such a copy is a time of unknown scale. Ratios of two times in one shot survive; seconds do not.
-
-## 2.11 Games
+## 2.10 Games
 
 If each boxer picks an action to suit what the other is expected to do, the choice of punches is a game, and its solution is usually a mixture. Professional tennis servers (Walker & Wooders, 2001) and football penalty takers (Palacios-Huerta, 2003) win at nearly equal rates with each of the options they mix, as the theory predicts, though the tennis players switched sides too often to be random. Akin et al. (2021) studied incentives and strategic behaviour among professional boxers. No published test was found of whether boxers mix their *punches* as the theory requires. Such a test needs punch-by-punch records with outcomes, and would be a good use of the coded data behind the studies in Section 2.7.
 
-## 2.12 What is missing
+## 2.11 What is missing
 
-Four gaps shape the rest of the paper. The order of segments has been measured in few boxers and mostly in small laboratories. The benefit of that order, as opposed to its existence, has hardly been estimated for punches. No study was found that validates the timing of segments in single-camera film of boxing. And no study was found that compares the same boxer's mechanics in training and in a real contest.
+Three gaps shape the rest of the paper. The order of segments has been measured in few boxers and mostly in small laboratories. The benefit of that order, as opposed to its existence, has hardly been estimated for punches. And the qualities of good technique are usually studied one at a time, so that what one costs another is seldom stated.

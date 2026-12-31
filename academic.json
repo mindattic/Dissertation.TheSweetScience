@@ -4,7 +4,7 @@
     "chapters": "chapters",
     "body": [ "0[1-9]-*.md" ],
     "exclude": [ "*-references.md" ],
-    "note": "Body is chapters 01 to 09; the total adds the front matter and appendices; neither includes the reference list."
+    "note": "Body is chapters 01 to 06; the total adds the front matter and appendices; neither includes the reference list."
   },
   "publish": {
     "directory": "exports",
