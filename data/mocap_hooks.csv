@@ -1,0 +1,2 @@
+take,t,hand,side,speed,bend_load,bend_peak,bend_contact,elbow_minus_fist,elbow_minus_shoulder,fist_minus_shoulder,slope_contact,slope_load,chest_turn,hip_turn,load_to_contact_ms,lead_pivot,rear_pivot,lead_pivot_t,rear_pivot_t,com_load,com_contact,t_hip,t_chest,contact_after_peak_ms
+14_01,24.23,lead,Left,6.636,54.896,129.042,131.353,-0.113,-0.016,0.096,35.021,41.005,94.255,65.213,341.667,0.952,9.647,-66.667,-150.0,0.549,0.452,-141.667,-116.667,75.0
