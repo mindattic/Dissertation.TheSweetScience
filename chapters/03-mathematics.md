@@ -67,7 +67,7 @@ This suggests a reading of the synchrony found in short karate punches (Section 
 
 A standing body stays up without a step if its centre of mass stays over its base of support, the area under and between the feet. A moving body needs more. Treating it as an inverted pendulum of length $l$, Hof et al. (2005, abstract) showed that the point which must stay inside the base is
 
-$$X = x + \frac{\dot x}{\sqrt{g/l}},$$
+$$X = x + \dot x \sqrt{l/g} ,$$
 
 the *extrapolated* centre of mass. With $l$ near 1 m, each 1 m/s of forward speed moves the critical point 0.32 m ahead of the centre of mass. The margin of stability $b$ is the distance from $X$ to the edge of the base; negative values demand a step, a clinch or a fall.
 
@@ -79,11 +79,11 @@ A lunge at 1 m/s from a stance 0.6 m long, with the mass central, uses up the wh
 
 Let $h(t)$ be the distance from the guarding hand to the chin while the other hand punches. The simplest measure of cover is its mean,
 
-$$C = \frac{1}{T}\int_0^T h(t)\,dt ,$$
+$$C = \frac{\int_0^T h(t)\,dt}{T} ,$$
 
 in units of body size. Smaller is better, all else equal. A fuller measure would integrate over the lines along which a counter could arrive. With $\Omega$ the set of directions from the opponent's shoulders to the chin and jaw, and $B(t)$ those blocked by gloves, forearms, shoulder or head position, exposure is
 
-$$X_e = \frac1T \int_0^T \mu\big(\Omega \setminus B(t)\big)\,dt ,$$
+$$X_e = \frac{\int_0^T \mu(\Omega \setminus B(t))\,dt}{T} ,$$
 
 with $\mu$ weighting directions by how likely they are to be used. Two boxers with the same $C$ can have different $X_e$: one with a hand by the cheek, one with the chin behind a raised lead shoulder.
 

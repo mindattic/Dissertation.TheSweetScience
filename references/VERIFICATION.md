@@ -12,8 +12,9 @@ The source-by-source notes, with what each work actually establishes and how it 
 
 ## Corrections made to the working draft
 
-The ledger appendix, section Z.4, lists the errors that verification found and corrected. The most significant are summarized here as each pass finds them.
+The ledger appendix, section B.4, lists the errors that verification found and corrected. The most significant: the people measured by Adamec et al. (2021) had no fight training; Roberts et al. (2013) found that closer synchrony went with more force; Stanley et al. (2018) could not be opened, so its claim about the elbow is marked unverified.
 
 ## Items still to confirm before submission
 
-See the open items at the end of the newest pass in the ledger appendix. None yet.
+- Stanley et al. (2018), full text: hooks in three dimensions.
+- Winter (2009): the segment-mass table, against the book itself.

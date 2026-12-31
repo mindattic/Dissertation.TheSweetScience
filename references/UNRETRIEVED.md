@@ -5,20 +5,19 @@ any of these through an institutional library, an interlibrary loan or a purchas
 read in full and, for removed works, restored. The level of every source still cited is recorded in
 the verification ledger appendix (`chapters/90-appendix-verification-ledger.md`).
 
-## 1. Still cited, but checked only at the cited passage (0)
-
-Each cited passage was found in the work's own text by searching it, and the citing sentence was
-checked against it. The rest of the work was not read.
+## 1. Cited from the abstract only; the full text would add most
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
+| Stanley et al. (2018) | Abstract | 2.3 | *Int. J. Perform. Anal. Sport, 18*(5): hook angles, order of joints |
+| Piorkowski et al. (2011) | Abstract | 2.1 | *Sports Biomechanics, 10*(1) |
+| Walilko et al. (2005) | Abstract | 2.1, 2.2 | *Br. J. Sports Med., 39*(10) |
+| Alexander (1991); Herring & Chapman (1992); Putnam (1993) | Abstracts | 2.3, 3.3 | Library copies |
+| Hof et al. (2005) | Abstract | 3.4 | *J. Biomech., 38*(1) |
 
-## 2. Cited from a preprint because the published version could not be opened (0)
+## 2. Record only
 
 | Work | What was checked | Cited in | Copy to get |
 |---|---|---|---|
-
-## 3. Removed because no copy could be read (0)
-
-| Work | What was checked | Cited in | Copy to get |
-|---|---|---|---|
+| Winter (2009) | Catalogue record | 5.2 | Segment-mass table |
+| Brownlow (1980), as cited in Mazzanti (2015) | Title, through the citing essay | 2.10 | *Sight and Sound, 49*(3) |
