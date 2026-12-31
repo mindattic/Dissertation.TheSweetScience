@@ -17,7 +17,7 @@ Positions were reconstructed from the joint rotations, converted to metres and s
 
 Each was searched for within 300 ms before to 67 ms after the fist's peak. Whole-body quantities use standard segment masses (Winter, 2009, as commonly tabulated): upper arm 2.8% of body mass, forearm and hand 2.2%, head and trunk 57.8%.
 
-The analysis was written twice. A first script, made for another purpose, was audited line by line. A second was then written independently, with its own punch detector, sharing only the code that reads the files. The first found 148 punches and the second 129. The audit found no error in the first script's timings. It found one weakness: about 19% of the speed peaks it accepted belonged to the hand's return and not to a punch.
+The analysis was written twice. A first script was audited line by line. A second was then written independently, with its own punch detector, sharing only the code that reads the files. The first found 148 punches and the second 129. The audit found no error in the first script's timings. It found one weakness: about 19% of the speed peaks it accepted belonged to the hand's return and not to a punch.
 
 **Table 5.1.** The two analyses compared: median time before the fist's peak speed, straights.
 

@@ -33,12 +33,12 @@ Hips, then chest, then fist.
 - Straights [C]: hips 88 (lead) and 100 ms (rear) before the fist, chest 50 ms before.
 - Haislet's instruction for the left hook [E1] is the same order in words: hip and shoulder turn first while the hand stays where it is, and the bent arm is
   whipped round only when the body has used up the shoulder's range.
-- For animation: hips lead the fist by 100-140 ms, chest by 50-110 ms. In the first third of the punch the fist should hardly move relative to the room.
+- Estimated for a full hook: hips lead the fist by 100-140 ms, chest by 50-110 ms. In the first third of the punch the fist should hardly move relative to the room.
   Feet start with the hips or slightly before.
 
-## What probably makes a hook look wrong
+## Common departures from the measured pattern
 
-These are the differences between the evidence and a common animated hook. They have not been checked against any game.
+These are ways in which a hook can depart from the evidence above. How often boxers make them was not measured.
 
 1. The arm swings on a still body. The body turns 60-95 degrees at the chest, and the arm mostly rides on it.
 2. Hips and chest turn together. The chest should trail the hips by about 25-50 ms, so for a moment the waist is wound.
